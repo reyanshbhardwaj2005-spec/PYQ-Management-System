@@ -1,0 +1,10 @@
+.idea/
+target/
+build/
+.gradle/
+local.properties
+uploads/
+.env
+*.log
+*.jks
+*.keystore
